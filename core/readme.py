@@ -6,6 +6,8 @@ from pathlib import Path
 
 from core.template_engine import TemplateEngine
 
+from core.logger import success
+
 
 def generate_readme(project_path: Path) -> None:
     """Generate a README from the project template."""
@@ -30,4 +32,4 @@ def generate_readme(project_path: Path) -> None:
         encoding="utf-8",
     )
 
-    print("   📄 README created")
+    success("README.md created")

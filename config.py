@@ -1,3 +1,6 @@
+AUTHOR = "Malik Alfred Lasisi"
+YEAR = "2026"
+
 from pathlib import Path
 
 # Root directory where the portfolio will be created

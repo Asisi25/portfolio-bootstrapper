@@ -5,6 +5,10 @@ Creates the directory structure for the Data Portfolio.
 """
 
 from pathlib import Path
+from core.readme import generate_readme
+from core.requirements import generate_requirements
+from core.gitignore import generate_gitignore
+from core.license import generate_license
 
 from config import (
     PORTFOLIO_ROOT,
@@ -55,6 +59,10 @@ def create_project_folders() -> None:
         print(f"\n📁 Project: {project}")
 
         create_project_structure(project_path)
+        generate_readme(project_path)
+        generate_requirements(project_path)
+        generate_gitignore(project_path)
+        generate_license(project_path)
 
 
 def create_project_structure(project_path: Path) -> None:

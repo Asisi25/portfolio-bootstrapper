@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "portfolio-bootstrapper"
+version = "1.0.0"
+description = "Bootstrapper for creating professional Data Analytics and Data Science portfolio projects."
+readme = "README.md"
+requires-python = ">=3.13"
+
+authors = [
+    { name = "Alfred Malik Lasisi", email = "maljaitsolutions@gmail.com" }
+]
+
+license = { text = "MIT" }
+
+dependencies = [
+    "rich"
+]
+
+keywords = [
+    "python",
+    "portfolio",
+    "data-science",
+    "data-analysis",
+    "bootstrap",
+    "automation"
+]
